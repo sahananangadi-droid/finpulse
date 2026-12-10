@@ -4,7 +4,7 @@ Browser-based expense tracker for Indian students and young earners who pay most
 It imports bank CSV statements, parses pasted bank SMS alerts, blocks duplicate transactions by UTR,
 auto-categorizes spending, keeps self-transfers out of expenses, and shows budget insights.
 
-**Live demo:** https://YOUR-USERNAME.github.io/finpulse/
+**Live demo:** [https://YOUR-USERNAME.github.io/finpulse/](https://sahananangadi-droid.github.io/finpulse/)
 
 **Team (REVA University, B.Tech CSE):** Sahana Bagi (R25EF231), Sahana K (R25EF232), Sahana N Angadi (R25EF233), Sai Sumanth A (R25EF234), Sai Vittal Hospet (R25EF235)
 
