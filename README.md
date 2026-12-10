@@ -6,7 +6,6 @@ auto-categorizes spending, keeps self-transfers out of expenses, and shows budge
 
 **Live demo:** [[https://sahananangadi-droid.github.io/finpulse/](https://sahananangadi-droid.github.io/finpulse/)]
 
-**Team (REVA University, B.Tech CSE):** Sahana Bagi (R25EF231), Sahana K (R25EF232), Sahana N Angadi (R25EF233), Sai Sumanth A (R25EF234), Sai Vittal Hospet (R25EF235)
 
 ## Features
 - Console login gate (simulated mobile OTP / Google / one-click demo user)
